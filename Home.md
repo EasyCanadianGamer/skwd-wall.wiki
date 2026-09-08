@@ -14,6 +14,6 @@ Currently this is beta of V2 ( A huge rewrite from quickshell to rust ) and so n
 I am not gonna list majority of the features here but this wiki is meant to help you understand ( and help me as by the time I am writing this wiki I am also learning more about it!) 
 
 ## Pages
-[Home](Home)
-[Installation & Setup](Installation-&-Setup)
-[Settings](Settings)
+- [Home](Home)
+- [Installation & Setup](Installation-&-Setup)
+- [Settings](Settings)
