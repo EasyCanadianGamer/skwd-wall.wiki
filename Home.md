@@ -15,5 +15,5 @@ I am not gonna list majority of the features here but this wiki is meant to help
 
 ## Pages
 [Home](Home)
-[Installation & Setup](Installation & Setup)
-[Home](Home)
+[Installation & Setup](Installation-&-Setup)
+[Settings](Settings)
